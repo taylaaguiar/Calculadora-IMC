@@ -1,0 +1,17 @@
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\bin\Debug\net8.0-windows\Tayla - Calculadora IMC.exe
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\bin\Debug\net8.0-windows\Tayla - Calculadora IMC.deps.json
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\bin\Debug\net8.0-windows\Tayla - Calculadora IMC.runtimeconfig.json
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\bin\Debug\net8.0-windows\Tayla - Calculadora IMC.dll
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\bin\Debug\net8.0-windows\Tayla - Calculadora IMC.pdb
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\Tayla___Calculadora_IMC.Form1.resources
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\Tayla___Calculadora_IMC.Properties.Resources.resources
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\Tayla - Calculadora IMC.csproj.GenerateResource.cache
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\Tayla - Calculadora IMC.GeneratedMSBuildEditorConfig.editorconfig
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\Tayla - Calculadora IMC.AssemblyInfoInputs.cache
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\Tayla - Calculadora IMC.AssemblyInfo.cs
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\Tayla - Calculadora IMC.csproj.CoreCompileInputs.cache
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\Tayla - Calculadora IMC.dll
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\refint\Tayla - Calculadora IMC.dll
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\Tayla - Calculadora IMC.pdb
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\Tayla - Calculadora IMC.genruntimeconfig.cache
+G:\Tayla DDS01\Tayla - Calculadora IMC\Tayla - Calculadora IMC\obj\Debug\net8.0-windows\ref\Tayla - Calculadora IMC.dll

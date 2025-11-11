@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Tayla - Calculadora IMC/1.0.0": {
+        "runtime": {
+          "Tayla - Calculadora IMC.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Tayla - Calculadora IMC/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
